@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReLeaf dashboard</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/leaf.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&display=swap">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<section id="gate">
+  <form id="signin">
+    <span class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 47C2 24 16 6 47 5c1 27-14 41-34 36M5 47C13 34 20 27 31 19"/></svg>ReLeaf</span>
+    <h1>Team sign-in</h1>
+    <label for="code">Passcode<input id="code" type="password" required autocomplete="current-password"></label>
+    <p id="gateerr" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+    <a href="index.html">Back to the shop</a>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <aside>
+    <span class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 47C2 24 16 6 47 5c1 27-14 41-34 36M5 47C13 34 20 27 31 19"/></svg>ReLeaf</span>
+    <nav id="tabs" aria-label="Dashboard">
+      <a href="#overview">Overview</a><a href="#orders">Orders <b id="n-orders"></b></a><a href="#products">Products</a><a href="#enquiries">Enquiries <b id="n-enq"></b></a><a href="#paper">Paper saved</a><a href="#options">Settings</a>
+    </nav>
+    <div class="out"><a href="index.html">View shop</a><button id="signout" type="button">Sign out</button></div>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<div id="tip" aria-hidden="true"></div>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

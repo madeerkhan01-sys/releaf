@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReLeaf | Sustainable stationery</title>
+<meta name="description" content="Notepads, notebooks, envelopes and bookmarks made by hand in Islamabad and Rawalpindi from paper that offices and campuses throw away.">
+<meta property="og:title" content="ReLeaf | Sustainable stationery">
+<meta property="og:description" content="Handmade stationery from paper that offices and campuses throw away.">
+<meta property="og:image" content="img/collection.jpg">
+<meta name="theme-color" content="#143d2e">
+<link rel="icon" href="img/leaf.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the shop</a>
+
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="ReLeaf home">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 47C2 24 16 6 47 5c1 27-14 41-34 36M5 47C13 34 20 27 31 19"/></svg>
+    <span>ReLeaf</span>
+  </a>
+  <nav id="nav" aria-label="Main">
+    <a href="#story">How it's made</a><a href="#impact">Impact</a><a href="#shop">Shop</a><a href="#gifting">Company gifts</a>
+  </nav>
+  <button class="cartbtn" id="cartbtn" type="button">Basket <b id="count">0</b></button>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="herotext">
+    <h1>Yesterday's printouts, made worth keeping</h1>
+    <p>We collect paper that offices and campuses in Islamabad and Rawalpindi throw away, and turn it by hand into notepads, notebooks, envelopes and bookmarks.</p>
+    <div class="row"><a class="btn" href="#shop">Shop the collection</a><a class="link" href="#story">See how it's made</a></div>
+  </div>
+  <figure class="heropic"><img src="img/collection.jpg" width="1418" height="1600" alt="ReLeaf notepads, envelopes, bookmarks, round pads and a jute-bound notebook laid out on a green bench"></figure>
+  <svg class="thread" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-20 210C180 120 330 280 520 215S700 70 760 120 700 250 640 190 760 60 880 130 1150 290 1470 130"/></svg>
+</section>
+
+<section class="story" id="story">
+  <div class="stage"><canvas id="pulp" aria-hidden="true"></canvas></div>
+  <div class="steps">
+    <article><h2>It starts as waste</h2><p>Used sheets come to us from offices, classrooms and print shops. We sort them by hand before anything else happens.</p></article>
+    <article><h2>Torn up and pulped</h2><p>The sheets are torn small, soaked and blended into a smooth pulp. Colour goes into the pulp here.</p></article>
+    <article><h2>Lifted on a mould</h2><p>A mesh screen is dipped into the vat and raised. Water runs out and the fibres settle into a new sheet.</p></article>
+    <article><h2>Pressed, then dried</h2><p>Each sheet is laid on muslin, pressed and left to dry for one to two days. Petals and leaves are pressed in while it is wet.</p></article>
+    <article><h2>Cut, folded and bound</h2><p>Thin sheets become pages, medium ones fold into envelopes, and thick ones make covers and bookmarks. Jute holds it together.</p><a class="btn" href="#shop">See what it becomes</a></article>
+  </div>
+</section>
+
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="impacthead">
+      <h2>How much paper goes through your office?</h2>
+      <p>Move the slider to your team size. The figures use published averages for office workers.</p>
+    </div>
+    <div class="calc">
+      <label for="team">People in your office <output id="teamout" for="team">40</output></label>
+      <input type="range" id="team" min="1" max="100" value="40">
+      <div class="pile" id="pile" aria-hidden="true"></div>
+      <dl>
+        <div><dt>Sheets used in a year</dt><dd id="sheets">400,000</dd></div>
+        <div><dt>Weight of that paper</dt><dd id="kg">2,000 kg</dd></div>
+        <div class="hot"><dt>Sheets thrown away the day they are printed</dt><dd id="binned">180,000</dd></div>
+      </dl>
+      <p class="fine">Based on up to 10,000 sheets per office worker a year (Minnesota Office of Environmental Assistance), 45% of prints discarded within a day (Xerox), and 5 g for an A4 sheet of 80 gsm.</p>
+    </div>
+    <div class="goals">
+      <h3>The Sustainable Development Goals we work towards</h3>
+      <ul>
+        <li><b>11</b><span><strong>Sustainable cities</strong>Waste paper is collected and reused inside the twin cities.</span></li>
+        <li><b>12</b><span><strong>Responsible consumption</strong>Each product can stand in for one made from new paper.</span></li>
+        <li><b>13</b><span><strong>Climate action</strong>Paper stays in use for longer before it is thrown away.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="shophead">
+      <h2>The shop</h2>
+      <p>Most people we surveyed told us they would not pay extra for recycled paper, so we cut the notepad from Rs. 350 to Rs. 250.</p>
+    </div>
+    <div class="filters">
+      <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+      <label class="sort" for="sort">Sort by <select id="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="gifting" id="gifting">
+  <div class="wrap">
+    <figure><img src="img/box.jpg" width="700" height="820" loading="lazy" alt="The ReLeaf kraft drawer box, half open, with the leaf logo on the lid"></figure>
+    <div>
+      <h2>Company gifts with your logo on the cover</h2>
+      <p>We make to order, so colours, names, messages and logos are decided before the paper is. Tell us what the occasion is and how many you need.</p>
+      <form id="enquiry">
+        <label for="eq-company">Company or organisation<input id="eq-company" required maxlength="80" autocomplete="organization"></label>
+        <label for="eq-person">Your name<input id="eq-person" required maxlength="60" autocomplete="name"></label>
+        <label for="eq-contact">Phone or email<input id="eq-contact" required maxlength="80"></label>
+        <label for="eq-qty">How many gifts<input id="eq-qty" type="number" min="1" max="5000" value="20" required></label>
+        <label class="wide" for="eq-message">What would you like?<textarea id="eq-message" rows="3" maxlength="500" placeholder="For example: notepads with our logo for a year-end event"></textarea></label>
+        <button class="btn" type="submit">Prepare enquiry</button>
+        <div class="wide sent" id="eq-done" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="care">
+  <div class="wrap">
+    <h2>Good to know</h2>
+    <div>
+      <details open><summary>What is it like to write on?</summary><p>It is handmade paper, so it has more texture than a printed notebook. We test different sheet thicknesses for pages, envelopes and covers. A pencil, ballpoint or fine marker is a good place to start.</p></details>
+      <details><summary>Can I add a name or a message?</summary><p>Yes. Write it in the personal message box when you add an item to your basket. We confirm the design, and any extra cost, before we make it.</p></details>
+      <details><summary>How do I pay and get my order?</summary><p>Send us your order on WhatsApp from the checkout. We reply to confirm the total, delivery and payment. We serve Islamabad and Rawalpindi.</p></details>
+      <details><summary>Why does recycled not cost more here?</summary><p>Our raw material is paper that would have been thrown away, and we make each piece ourselves. We think a better choice should not carry a higher price.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Stationery with a purpose</p>
+    <nav aria-label="Footer"><a href="#story">How it's made</a><a href="#impact">Impact</a><a href="#shop">Shop</a><a href="#gifting">Company gifts</a><a href="pitch/">Investors</a><a href="admin.html">Team sign-in</a></nav>
+    <p>ReLeaf, handmade in Islamabad and Rawalpindi.</p>
+  </div>
+</footer>
+
+<dialog id="product" aria-label="Product details"></dialog>
+<dialog id="cart" class="drawer" aria-label="Basket"></dialog>
+<div id="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/story.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
